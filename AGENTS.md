@@ -40,3 +40,4 @@ use the editor.
 
 - Use the shared ItemForm for deposits and edits; member edits preserve ownership and return pending/revision records to review, while staff edits retain status.
 - Contact messages require a signed-in sender and are persisted with sender/admin-only read access; only admins may change message status.
+- All department selectors and AI metadata suggestions use the shared repository department list to prevent divergent choices.

@@ -1,5 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { canDownload, normalizeArabic, searchItems } from "@/data/repository";
+import { canDownload, departments, normalizeArabic, searchItems } from "@/data/repository";
+
+describe("college departments", () => {
+  it("includes documents, libraries and information in the shared department choices", () => {
+    expect(departments).toContain("الوثائق والمكتبات والمعلومات");
+  });
+});
 
 describe("access rules", () => {
   it("open items download for everyone", () => expect(canDownload("open", false)).toBe(true));

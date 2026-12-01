@@ -27,7 +27,7 @@ export const collections: Collection[] = [
   { slug: "lectures", title: "المحاضرات والمواد التعليمية", description: "المحاضرات والمواد التعليمية الرقمية", icon: "🎧" },
 ];
 
-export const departments = ["النحو والصرف", "البلاغة والنقد", "الأدب والنقد", "أصول اللغة", "التاريخ والحضارة"];
+export const departments = ["النحو والصرف", "البلاغة والنقد", "الأدب والنقد", "أصول اللغة", "التاريخ والحضارة", "الوثائق والمكتبات والمعلومات"];
 
 export interface Item {
   id: string; // dc.identifier

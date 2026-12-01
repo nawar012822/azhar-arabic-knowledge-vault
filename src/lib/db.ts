@@ -1,7 +1,7 @@
 import { queryOptions } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
 import type { Database } from "@/integrations/supabase/types";
-import type { AccessLevel, Item, ItemStatus } from "@/data/repository";
+import { departments, type AccessLevel, type Item, type ItemStatus } from "@/data/repository";
 
 export type ItemRow = Database["public"]["Tables"]["items"]["Row"];
 
@@ -57,7 +57,7 @@ export const itemQuery = (identifier: string) =>
     },
   });
 
-export const departmentsList = ["النحو والصرف", "البلاغة والنقد", "الأدب والنقد", "أصول اللغة", "التاريخ والحضارة"];
+export const departmentsList = departments;
 
 /** كل المواد بكل حالاتها (للمشرفين؛ قواعد قاعدة البيانات تمنع غيرهم). */
 export const allItemsQuery = queryOptions({
