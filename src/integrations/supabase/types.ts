@@ -25,6 +25,7 @@ export type Database = {
           subject: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -53,6 +54,7 @@ export type Database = {
           item_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           item_id: string
@@ -103,6 +105,7 @@ export type Database = {
           title: string
           views: number
         }
+        ComputedFields: never
         Insert: {
           abstract?: string
           access?: string
@@ -171,6 +174,7 @@ export type Database = {
           id: string
           orcid: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email?: string
@@ -195,6 +199,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           department?: string | null
