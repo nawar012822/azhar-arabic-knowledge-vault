@@ -191,6 +191,36 @@ export type Database = {
         }
         Relationships: []
       }
+      research_conversations: {
+        Row: {
+          active_run: string | null
+          messages: NonNullable<Json>
+          updated_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          active_run?: string | null
+          messages?: NonNullable<Json>
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          active_run?: string | null
+          messages?: NonNullable<Json>
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "research_conversations_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: true
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       user_roles: {
         Row: {
           created_at: string
